@@ -1,16 +1,34 @@
-## Hi there 👋
+# Anton Leonov
 
-<!--
-**Humanfrom/Humanfrom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Product Engineer / Senior Frontend Engineer focused on building scalable web applications, SaaS products and real-time platforms.
 
-Here are some ideas to get you started:
+## Core stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Node.js
+- WebSockets
+- Docker
+
+## Engineering focus
+
+- Frontend architecture
+- Product engineering
+- Real-time systems
+- Performance optimization
+- Developer experience
+- AI-assisted development
+
+## Currently interested in
+
+- SaaS products
+- AI tools
+- Developer platforms
+- Remote international teams
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/anton-leonov-149a05a5
+- Telegram: https://t.me/humanfrom
